@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#fff8e7" />
+  <title>Johnny Builds to Mars</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="index.html" aria-label="Johnny Builds to Mars home">
+        <span class="brand-mark">✦</span>
+        <span>Little Orbit Press</span>
+      </a>
+      <div class="top-actions">
+        <span class="reader-note">A story for Parker &amp; Pine</span>
+        <button class="sound-button" id="soundToggle" type="button" aria-pressed="true" title="Toggle page sounds">
+          <span aria-hidden="true">🔊</span><span class="sound-label">Sound on</span>
+        </button>
+      </div>
+    </header>
+
+    <section class="story-header" aria-labelledby="storyTitle">
+      <div>
+        <p class="eyebrow">An interactive storybook</p>
+        <h1 id="storyTitle">Johnny Builds to Mars</h1>
+      </div>
+      <div class="progress-wrap">
+        <div class="progress-label"><span id="progressText">Page 1 of 5</span><span id="progressPercent">20%</span></div>
+        <div class="progress-track" aria-hidden="true"><span id="progressBar"></span></div>
+      </div>
+    </section>
+
+    <section class="book-area" aria-label="Storybook">
+      <button class="page-arrow prev" id="prevPage" type="button" aria-label="Previous page">‹</button>
+      <div class="book-shadow"></div>
+      <article class="book" id="book" aria-live="polite">
+        <div class="page page-art" id="pageArt"></div>
+        <div class="page page-copy">
+          <div class="page-number" id="pageNumber">01</div>
+          <div class="copy-inner" id="pageCopy"></div>
+          <div class="page-hint" id="pageHint"></div>
+        </div>
+      </article>
+      <button class="page-arrow next" id="nextPage" type="button" aria-label="Next page">›</button>
+    </section>
+
+    <div class="pager-dots" id="pagerDots" aria-label="Choose a story page"></div>
+    <p class="swipe-note"><span aria-hidden="true">↔</span> Use the arrows or tap a page dot to explore</p>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
